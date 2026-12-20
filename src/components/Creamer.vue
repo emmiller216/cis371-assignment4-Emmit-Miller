@@ -12,18 +12,21 @@
   position: relative;
   height: 20%;
   width: 100%;
-  background-color: #c6c6c6;
+  @include foam-color(#c6c6c6);
   animation: pour-tea 2s 2s forwards;
 }
 .foam {
   display: block;
-  background: #e4e0d2;
+  @include foam-color(#e4e0d2);
   border-radius: 30px;
   height: 40px;
   width: 40px;
   position: absolute;
 }
 
+.foam-color:nth-child($color){
+  background-color: $color;
+}
 .foam:nth-child(1) {
   top: 0px;
   left: -3px;
