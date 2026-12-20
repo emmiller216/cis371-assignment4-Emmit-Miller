@@ -17,6 +17,10 @@
         <template v-for="temp in temps" :key="temp">
           <label>
             <input
+            type="text"
+            name = "Make Beverage"
+            v-bind="recipe"/>
+            <input
               type="radio"
               name="temperature"
               :id="`r${temp}`"
